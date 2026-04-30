@@ -1,4 +1,4 @@
-const API = "http://localhost:3000";
+const API = "https://todo-app-4cha.onrender.com";
 
 // load tasks on start
 async function loadTasks() {
